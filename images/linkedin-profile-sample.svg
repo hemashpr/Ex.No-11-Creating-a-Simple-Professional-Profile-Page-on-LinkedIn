@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050">
+<rect width="1400" height="1050" fill="#f3f6f8"/>
+<rect width="1400" height="86" fill="#ffffff"/>
+<text x="52" y="55" font-family="Arial,sans-serif" font-size="38" font-weight="bold" fill="#0a66c2">in</text>
+<rect x="150" y="22" width="430" height="42" rx="21" fill="#eef3f8"/>
+<text x="180" y="50" font-family="Arial,sans-serif" font-size="20" fill="#52616b">Search</text>
+<text x="1000" y="52" font-family="Arial,sans-serif" font-size="18" fill="#52616b">Home    My Network    Jobs    Messaging</text>
+<rect x="80" y="125" width="900" height="855" rx="14" fill="#ffffff" stroke="#d7dfe5" stroke-width="2"/>
+<rect x="80" y="125" width="900" height="230" rx="14" fill="#dbeafe"/>
+<rect x="80" y="340" width="900" height="15" fill="#dbeafe"/>
+<path d="M80 285 L280 145 L500 285 L700 155 L980 290 L980 355 L80 355 Z" fill="#93c5fd"/>
+<path d="M80 315 L330 205 L550 315 L760 200 L980 315 L980 355 L80 355 Z" fill="#60a5fa"/>
+<circle cx="205" cy="355" r="94" fill="#ffffff" stroke="#ffffff" stroke-width="8"/>
+<circle cx="205" cy="355" r="82" fill="#dbeafe"/>
+<circle cx="205" cy="327" r="29" fill="#64748b"/>
+<path d="M145 414 Q205 350 265 414 L265 432 L145 432 Z" fill="#64748b"/>
+<text x="330" y="405" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#172b4d">Student Name</text>
+<text x="330" y="448" font-family="Arial,sans-serif" font-size="23" fill="#334155">Electrical Engineering Student | Saveetha Engineering College</text>
+<text x="330" y="487" font-family="Arial,sans-serif" font-size="20" fill="#64748b">Chennai, Tamil Nadu, India</text>
+<rect x="330" y="520" width="190" height="48" rx="24" fill="#0a66c2"/>
+<text x="370" y="551" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Open to</text>
+<rect x="535" y="520" width="175" height="48" rx="24" fill="#ffffff" stroke="#0a66c2" stroke-width="2"/>
+<text x="572" y="551" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#0a66c2">Add profile</text>
+<rect x="1000" y="125" width="320" height="200" rx="14" fill="#ffffff" stroke="#d7dfe5" stroke-width="2"/>
+<text x="1030" y="170" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#172b4d">Profile checklist</text>
+<text x="1030" y="215" font-family="Arial,sans-serif" font-size="19" fill="#334155">✓ Headline</text>
+<text x="1030" y="250" font-family="Arial,sans-serif" font-size="19" fill="#334155">✓ About</text>
+<text x="1030" y="285" font-family="Arial,sans-serif" font-size="19" fill="#334155">✓ Education and skills</text>
+<rect x="1000" y="350" width="320" height="210" rx="14" fill="#ffffff" stroke="#d7dfe5" stroke-width="2"/>
+<text x="1030" y="395" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#172b4d">Public profile</text>
+<text x="1030" y="435" font-family="Arial,sans-serif" font-size="18" fill="#52616b">linkedin.com/in/</text>
+<text x="1030" y="465" font-family="Arial,sans-serif" font-size="18" fill="#52616b">sample-profile</text>
+<text x="1030" y="515" font-family="Arial,sans-serif" font-size="18" fill="#0a66c2">Profile link copied</text>
+<rect x="105" y="475" width="850" height="205" rx="12" fill="#ffffff" stroke="#d7dfe5" stroke-width="2"/>
+<text x="140" y="520" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#172b4d">About</text>
+<text x="140" y="565" font-family="Arial,sans-serif" font-size="21" fill="#334155">Engineering student interested in learning core engineering concepts,</text>
+<text x="140" y="600" font-family="Arial,sans-serif" font-size="21" fill="#334155">developing practical skills, and collaborating on technical projects.</text>
+<text x="140" y="635" font-family="Arial,sans-serif" font-size="21" fill="#334155">This sample summary should be edited to reflect the student's real profile.</text>
+<rect x="105" y="700" width="850" height="240" rx="12" fill="#ffffff" stroke="#d7dfe5" stroke-width="2"/>
+<text x="140" y="745" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#172b4d">Education</text>
+<text x="140" y="790" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#334155">Saveetha Engineering College</text>
+<text x="140" y="825" font-family="Arial,sans-serif" font-size="20" fill="#52616b">Degree and field of study: enter actual details</text>
+<text x="140" y="860" font-family="Arial,sans-serif" font-size="20" fill="#52616b">Study dates: enter actual start and expected completion year</text>
+<text x="140" y="910" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#334155">Skills</text>
+<text x="230" y="910" font-family="Arial,sans-serif" font-size="20" fill="#52616b">Add relevant skills that you can demonstrate</text>
+<text x="80" y="1020" font-family="Arial,sans-serif" font-size="18" fill="#64748b">Illustrative output mock-up for Experiment 11. Replace sample labels with verified profile details before publishing.</text>
+</svg>
